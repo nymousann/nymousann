@@ -1,50 +1,70 @@
 <div align="center">
 
-# 👋 Hi, I'm Nymousann
+# 🚀 NYMOUSANN
 
-### 🚀 Future Server Engineer
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&center=true&width=600&lines=Linux+Enthusiast;Cloud+Computing;Cybersecurity+Learner;Backend+Developer;Always+Learning..." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Future+Server+Engineer;Linux+Enthusiast;Cloud+Computing;Cybersecurity+Learner;Backend+Developer" />
 
 </div>
 
 ---
 
-# 💫 About Me
+```console
+$ whoami
 
-```bash
-Name      : Nymousann
+Name      : Virgi
+Username  : nymousann
+Role      : Computer Engineering Student
+Focus     : Linux Server | Networking | Cloud
+Status    : Learning Every Day 🚀
 Location  : Indonesia 🇮🇩
-Focus     : Linux • Server • Networking
-Learning  : Cloud Computing
-Dream Job : Server Engineer
-Status    : Always Learning 🚀
 ```
 
 ---
 
-## 🛠 Tech Stack
+# ⚡ Tech Stack
 
-![Linux](https://img.shields.io/badge/Linux-black?style=for-the-badge&logo=linux)
+<p align="center">
 
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu)
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,bash,git,github,mysql,mariadb,react,laravel,python,vscode"/>
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react)
+</p>
 
 ---
 
-## 🚀 Current Mission
+# 🚀 Current Mission
 
-- 🐧 Linux Server
+- 🐧 Master Linux Server
+- 🌐 Learn Networking
 - ☁️ Cloud Computing
 - 🔒 Cybersecurity
-- 🖥 DevOps
-- 📚 Networking
+- ⚛️ Backend Development
 
 ---
 
-⭐ More awesome things are coming...
+# 📊 GitHub Stats
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=nymousann&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nymousann&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 🔥 GitHub Streak
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=nymousann&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+<div align="center">
+
+## ⭐ Building Awesome Projects One Commit at a Time
+
+</div>
