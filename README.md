@@ -2,21 +2,24 @@
 
 # 🚀 NYMOUSANN
 
+<img src="./assets/space.svg" width="100%" />
+
+<br>
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Future+Server+Engineer;Linux+Enthusiast;Cloud+Computing;Cybersecurity+Learner;Backend+Developer" />
 
 </div>
+
 
 ---
 
 ```console
 $ whoami
 
-Name      : Virgi
 Username  : nymousann
 Role      : Computer Engineering Student
 Focus     : Linux Server | Networking | Cloud
 Status    : Learning Every Day 🚀
-Location  : Indonesia 🇮🇩
 ```
 
 ---
@@ -33,7 +36,7 @@ Location  : Indonesia 🇮🇩
 
 # 🚀 Current Mission
 
-- 🐧 Master Linux Server
+- 🐧 Linux Server
 - 🌐 Learn Networking
 - ☁️ Cloud Computing
 - 🔒 Cybersecurity
