@@ -1,63 +1,162 @@
-# 👾 Halo! Saya [Nama Anda] 👾
-
-Saya adalah seorang pengembang yang menyukai estetika *retro pixel art* dan membangun hal-hal keren.
-
----
-
-## 💻 Area Kerja Saya (Terinspirasi oleh image_0.png)
-
 <div align="center">
-  <img src="path/to/your/image_0.png" width="80%" alt="Inspirasi Pixel Art Gamer Den">
+
+<img src="./assets/space.svg" width="100%" />
+
+# 🚀 NYMOUSANN
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=700&lines=Future+Server+Engineer;Linux+Enthusiast;Cloud+Computing;Cybersecurity+Learner;Backend+Developer;Never+Stop+Learning" />
+
+<p>
+
+<img src="https://komarev.com/ghpvc/?username=nymousann&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge"/>
+
+<img src="https://img.shields.io/github/followers/nymousann?style=for-the-badge&logo=github"/>
+
+<img src="https://img.shields.io/github/stars/nymousann?style=for-the-badge&logo=github"/>
+
+</p>
+
 </div>
 
-*Latar belakang ini adalah tempat saya berkreasi, di mana kecintaan pada game klasik bertemu dengan pengembangan modern.*
+---
+
+# 💻 whoami
+
+```console
+$ whoami
+
+Name        : Virgi
+Username    : nymousann
+Role        : Computer Engineering Student
+Focus       : Linux Server | Networking | Cloud
+Dream Job   : Server Engineer
+OS          : Ubuntu Linux
+Status      : Learning Every Day 🚀
+Location    : Indonesia
+```
 
 ---
 
-## 🎨 Proyek Unggulan
+# 🚀 Current Mission
 
-Saya sering bekerja pada proyek-proyek yang memadukan desain visual dengan kode yang solid. Berikut adalah beberapa hal yang saya buat:
+```text
+[██████████░░░░░░░░░░] Linux Server
 
-1.  ### 🚀 [Nama Proyek 1](Link ke Proyek)
-    Aplikasi web dengan antarmuka pengguna yang terinspirasi oleh *game UI*.
+[████████░░░░░░░░░░░░] Networking
 
-2.  ### 🛠️ [Nama Proyek 2](Link ke Proyek)
-    Pustaka JavaScript untuk membuat animasi *pixel art* di kanvas HTML5.
+[███████░░░░░░░░░░░░░] Cloud Computing
 
-3.  ### 🐍 [Nama Proyek 3](Link ke Proyek)
-    Game *clone* klasik yang saya tulis dengan Python.
+[██████░░░░░░░░░░░░░░] Cybersecurity
 
----
-
-## 🛠️ *Tech Stack* Saya
-
-Saya fasih dalam berbagai bahasa pemrograman dan alat:
-
-- 🟢 **Frontend:** HTML, CSS, JavaScript (React, Vue)
-- 🟣 **Backend:** Node.js, Python (Django, Flask)
-- 💾 **Database:** PostgreSQL, MongoDB
-- 🔧 **Lainnya:** Docker, Git, Figma (untuk desain *pixel art*)
+[████████░░░░░░░░░░░░] Backend Development
+```
 
 ---
 
-## 🌱 Sedang Dipelajari
+# ⚡ Tech Stack
 
-Saat ini saya sedang mendalami:
+<p align="center">
 
-- [x] Desain *Game UI/UX*
-- [ ] *Shaders* di Unity
-- [ ] Kontribusi ke *Open Source*
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,docker,git,github,mysql,mariadb,python,react,laravel,nodejs,html,css,js,vscode"/>
 
----
-
-## 💬 Hubungi Saya
-
-Mari kita buat sesuatu yang keren bersama-sama!
-
-- 📧 [Email Anda](mailto:emailanda@contoh.com)
-- 🐦 [Twitter/X](Link ke Twitter/X)
-- 💼 [LinkedIn](Link ke LinkedIn)
+</p>
 
 ---
 
-> "Di dunia *pixel*, setiap titik sangat berarti."
+# 📊 GitHub Statistics
+
+<p align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nymousann&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nymousann&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 🔥 Contribution Streak
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=nymousann&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Trophy
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=nymousann&theme=tokyonight&column=4&margin-w=20&margin-h=20"/>
+
+</p>
+
+---
+
+# 📈 Activity Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nymousann&theme=tokyo-night&hide_border=true"/>
+
+</p>
+
+---
+
+# 🛰️ Current Objectives
+
+- 🐧 Master Linux Server
+- 🌐 Networking
+- ☁️ Cloud Infrastructure
+- 🔒 Cybersecurity
+- 🐳 Docker
+- ⚙️ DevOps
+- 🗄️ Database Administration
+- 🚀 Backend Development
+
+---
+
+# 🚀 Featured Projects
+
+| Project | Description |
+|---------|-------------|
+| 🖥️ Server Engineer App | Web App for Field Engineers |
+| 🐳 Docker Lab | Docker Learning Repository |
+| ☁️ Cloud Playground | Cloud Computing Practice |
+| 🔐 Cyber Lab | Ethical Hacking Practice |
+| 🐧 Linux Notes | Linux Commands & Administration |
+
+---
+
+# 🌌 Space Mission
+
+```text
+Mission            : Protect Open Source Galaxy
+Spaceship Status   : ONLINE
+Engine             : ACTIVE
+Fuel               : ██████████████ 100%
+Signal             : ████████████
+Enemies Destroyed  : ∞
+```
+
+---
+
+# 🐍 Contribution Snake
+
+<p align="center">
+
+<img src="https://raw.githubusercontent.com/nymousann/nymousann/output/github-contribution-grid-snake-dark.svg"/>
+
+</p>
+
+---
+
+<div align="center">
+
+## ⭐ "Every Commit Makes Me Better Than Yesterday."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:3D5AFE&height=120&section=footer"/>
+
+</div>
