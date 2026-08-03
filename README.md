@@ -1,73 +1,63 @@
-<div align="center">
+# 👾 Halo! Saya [Nama Anda] 👾
 
-# 🚀 NYMOUSANN
-
-<img src="./assets/space.svg" width="100%" />
-
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Future+Server+Engineer;Linux+Enthusiast;Cloud+Computing;Cybersecurity+Learner;Backend+Developer" />
-
-</div>
-
+Saya adalah seorang pengembang yang menyukai estetika *retro pixel art* dan membangun hal-hal keren.
 
 ---
 
-```console
-$ whoami
-
-Username  : nymousann
-Role      : Computer Engineering Student
-Focus     : Linux Server | Networking | Cloud
-Status    : Learning Every Day 🚀
-```
-
----
-
-# ⚡ Tech Stack
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,bash,git,github,mysql,mariadb,react,laravel,python,vscode"/>
-
-</p>
-
----
-
-# 🚀 Current Mission
-
-- 🐧 Linux Server
-- 🌐 Learn Networking
-- ☁️ Cloud Computing
-- 🔒 Cybersecurity
-- ⚛️ Backend Development
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=nymousann&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nymousann&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=nymousann&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
+## 💻 Area Kerja Saya (Terinspirasi oleh image_0.png)
 
 <div align="center">
-
-## ⭐ Building Awesome Projects One Commit at a Time
-
+  <img src="path/to/your/image_0.png" width="80%" alt="Inspirasi Pixel Art Gamer Den">
 </div>
+
+*Latar belakang ini adalah tempat saya berkreasi, di mana kecintaan pada game klasik bertemu dengan pengembangan modern.*
+
+---
+
+## 🎨 Proyek Unggulan
+
+Saya sering bekerja pada proyek-proyek yang memadukan desain visual dengan kode yang solid. Berikut adalah beberapa hal yang saya buat:
+
+1.  ### 🚀 [Nama Proyek 1](Link ke Proyek)
+    Aplikasi web dengan antarmuka pengguna yang terinspirasi oleh *game UI*.
+
+2.  ### 🛠️ [Nama Proyek 2](Link ke Proyek)
+    Pustaka JavaScript untuk membuat animasi *pixel art* di kanvas HTML5.
+
+3.  ### 🐍 [Nama Proyek 3](Link ke Proyek)
+    Game *clone* klasik yang saya tulis dengan Python.
+
+---
+
+## 🛠️ *Tech Stack* Saya
+
+Saya fasih dalam berbagai bahasa pemrograman dan alat:
+
+- 🟢 **Frontend:** HTML, CSS, JavaScript (React, Vue)
+- 🟣 **Backend:** Node.js, Python (Django, Flask)
+- 💾 **Database:** PostgreSQL, MongoDB
+- 🔧 **Lainnya:** Docker, Git, Figma (untuk desain *pixel art*)
+
+---
+
+## 🌱 Sedang Dipelajari
+
+Saat ini saya sedang mendalami:
+
+- [x] Desain *Game UI/UX*
+- [ ] *Shaders* di Unity
+- [ ] Kontribusi ke *Open Source*
+
+---
+
+## 💬 Hubungi Saya
+
+Mari kita buat sesuatu yang keren bersama-sama!
+
+- 📧 [Email Anda](mailto:emailanda@contoh.com)
+- 🐦 [Twitter/X](Link ke Twitter/X)
+- 💼 [LinkedIn](Link ke LinkedIn)
+
+---
+
+> "Di dunia *pixel*, setiap titik sangat berarti."
