@@ -25,14 +25,12 @@
 ```console
 $ whoami
 
-Name        : Virgi
 Username    : nymousann
 Role        : Computer Engineering Student
 Focus       : Linux Server | Networking | Cloud
 Dream Job   : Server Engineer
-OS          : Ubuntu Linux
+OS          : Ubuntu, Linux, fedora
 Status      : Learning Every Day 🚀
-Location    : Indonesia
 ```
 
 ---
@@ -107,7 +105,7 @@ Location    : Indonesia
 
 # 🛰️ Current Objectives
 
-- 🐧 Master Linux Server
+- 🐧 Linux Server
 - 🌐 Networking
 - ☁️ Cloud Infrastructure
 - 🔒 Cybersecurity
